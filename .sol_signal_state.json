@@ -1,11 +1,9 @@
 {
   "status": "blocked",
   "direction": "short",
-  "price": 65.85,
-  "timestamp": "2026-12-03 10:10 UTC",
+  "price": 67.48,
+  "timestamp": "2026-12-04 07:01 UTC",
   "blockers": [
-    "recent_liquidation",
-    "absorption",
-    "sl_trop_serre_long"
+    "oi_extreme"
   ]
 }
