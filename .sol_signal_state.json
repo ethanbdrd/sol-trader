@@ -1,11 +1,11 @@
 {
   "status": "blocked",
   "direction": "short",
-  "price": 53.17,
-  "timestamp": "2026-12-16 17:55 UTC",
+  "price": 54.19,
+  "timestamp": "2026-12-16 23:59 UTC",
   "blockers": [
+    "session",
     "macro_event",
-    "recent_liquidation",
-    "sl_trop_serre_long"
+    "recent_liquidation"
   ]
 }
