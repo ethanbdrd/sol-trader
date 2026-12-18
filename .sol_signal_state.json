@@ -1,11 +1,11 @@
 {
-  "status": "directional_blocked",
+  "status": "blocked",
   "direction": "short",
-  "price": 57.73,
-  "timestamp": "2026-12-18 18:51 UTC",
+  "price": 57.99,
+  "timestamp": "2026-12-18 22:44 UTC",
   "blockers": [
+    "session",
     "recent_liquidation",
-    "cvd_divergence",
     "sl_trop_serre_short"
   ]
 }
