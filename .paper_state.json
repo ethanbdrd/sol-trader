@@ -1,25 +1,4 @@
 {
  "go": null,
- "possible": {
-  "direction": "short",
-  "entry_time": "2026-12-18T13:48:23.695622+00:00",
-  "entry": 54.87,
-  "stop": 56.84000999999999,
-  "target": 50.92998000000001,
-  "risk_pct": 3.590322580645152,
-  "status": "open",
-  "exit_time": null,
-  "exit_price": null,
-  "exit_reason": null,
-  "gross_pct": null,
-  "costs_pct": null,
-  "funding_pct": null,
-  "net_pct": null,
-  "r_net": null,
-  "margin_pct": null,
-  "meta": {
-   "long_pts": 0,
-   "short_pts": 5
-  }
- }
+ "possible": null
 }
