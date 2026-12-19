@@ -1,9 +1,10 @@
 {
-  "status": "directional_blocked",
+  "status": "blocked",
   "direction": "short",
-  "price": 60.29,
-  "timestamp": "2026-12-19 21:12 UTC",
+  "price": 60.33,
+  "timestamp": "2026-12-19 23:51 UTC",
   "blockers": [
+    "session",
     "recent_liquidation"
   ]
 }
