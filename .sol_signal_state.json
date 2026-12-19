@@ -1,9 +1,9 @@
 {
   "status": "directional_blocked",
   "direction": "short",
-  "price": 59.36,
-  "timestamp": "2026-12-19 17:36 UTC",
+  "price": 60.29,
+  "timestamp": "2026-12-19 21:12 UTC",
   "blockers": [
-    "cvd_divergence"
+    "recent_liquidation"
   ]
 }
