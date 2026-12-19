@@ -17,38 +17,16 @@
 > [!IMPORTANT]
 > **This tool never places an order.** It is a filter for discretionary trades that I size and execute by hand. The only positions it opens are simulated.
 
-<!-- ============================================================
-     CAPTURES TELEGRAM : une fois les trois fichiers déposés dans
-     .github/assets/, supprimer ces commentaires autour du bloc <p>.
-
 <p align="center">
-  <img width="270" alt="Telegram alert for a go verdict: direction, price, score and the signals behind it" src=".github/assets/telegram-go.png">
-  <img width="270" alt="Telegram alert for a blocked verdict, listing the reasons not to trade" src=".github/assets/telegram-blocked.png">
-  <img width="270" alt="Telegram alert for a possible verdict: a direction without enough consensus for a go" src=".github/assets/telegram-possible.png">
+  <img width="340" alt="Telegram alert in French for a possible short on SOL/USDT: date, price, score of 0 long and 5 short points, one blocker on the long side, the signals behind the verdict and links for the manual checks" src=".github/assets/telegram-possible.png">
 </p>
 
-     Exemple réel, reconstruit avec build_telegram_message() depuis
-     signal_log.jsonl (analyse du 2026-12-08 07:05 UTC) :
+<p align="center"><sub>A real alert, as received on Telegram: a <code>possible</code> short, with the signals behind it and what remains to check by hand.</sub></p>
 
-[SIGNAL] ▼ SHORT -- SOL/USDT x10
-
-Date  : 2026-12-08 07:05 UTC
-Prix  : 59.8200 USDT
-Score : LONG 1 pts / SHORT 6 pts
-
-== SIGNAUX ==
-  - S2_ma200 [x2]
-  - S3_4h_structure
-  + S5_ma_alignment
-  - M3_btc_bias
-  - F3_ls_ratio
-  - E1_fvg_ob
-
-== VERIFICATION MANUELLE ==
-  Heatmap : coinank.com/chart/derivatives/liq-heat-map/solusdt/1w
-  Macro   : fr.investing.com/economic-calendar
-  CVD     : velo.xyz/futures/SOL
-============================================================ -->
+<!-- Captures à ajouter dans le <p> ci-dessus une fois déposées dans .github/assets/ :
+  <img width="270" alt="Telegram alert for a go verdict: direction, price, score and the signals behind it" src=".github/assets/telegram-go.png">
+  <img width="270" alt="Telegram alert for a blocked verdict, listing the reasons not to trade" src=".github/assets/telegram-blocked.png">
+-->
 
 <p align="center">
   <img width="820" alt="Line chart of the SOL/USDT price from 10 November to 19 December 2026, with the 81 verdicts issued by the bot below it: 3 go, 3 possible, 5 mixed, 26 directional_blocked, 44 blocked" src=".github/assets/verdict-history.png">
