@@ -1,12 +1,11 @@
 {
   "status": "blocked",
   "direction": "short",
-  "price": 59.83,
-  "timestamp": "2026-12-26 22:45 UTC",
+  "price": 60.4,
+  "timestamp": "2026-12-27 14:29 UTC",
   "blockers": [
-    "choch_4h",
-    "session",
-    "sl_trop_serre_long",
+    "oi_extreme",
+    "cvd_divergence",
     "sl_trop_serre_short"
   ]
 }
